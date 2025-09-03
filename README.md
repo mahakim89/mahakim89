@@ -47,9 +47,9 @@ Open to projects that need backend muscle, migrations from monoliths to APIs, pe
 
 ## Want to work together?
 
-* Email: [Reach Me](mailto:martinhakim@hotmail.com)
-* GitHub: [https://github.com/mahakim89](https://github.com/mahakim89)
-* LinkedIn: [https://www.linkedin.com/in/martinhakim](https://www.linkedin.com/in/martinhakim)
+* Email: [Email Me](mailto:martinhakim@hotmail.com)
+* GitHub: [My Github](https://github.com/mahakim89)
+* LinkedIn: [My Linkedin](https://www.linkedin.com/in/martinhakim)
 
 ## Looking Full stack roles
 
